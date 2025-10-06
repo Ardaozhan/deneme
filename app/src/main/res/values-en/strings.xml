@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">projeson</string>
+    <string name="aa">uygulamaya hosgeldiniz</string>
+    <string name="kullaniciPlaceHolder">Enter username</string>
+    <string name="sifrePlaceHolder">Enter password</string>
+
+</resources>

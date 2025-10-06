@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">projeson</string>
+    <string name="aa">Uygulamaya Hosgeldiniz</string>
+    <string name="ab">Kullanıcı adınız</string>
+    <string name="sifrePlaceHolder">Şifre</string>
+
+</resources>
